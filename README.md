@@ -16,9 +16,14 @@
 
 ---
 
-## Claude Code CLI 安裝與入門
+## 選擇使用介面
 
-使用本工具包前，請先安裝 Claude Code CLI（命令列工具），並在專案資料夾啟動 Claude Code。安裝方式、登入步驟和基本操作請參考[獨立教學](./Claude_Code_CLI_安裝與基本教學.md)。
+本工具包可以搭配終端機的 Claude Code CLI，或 Claude Desktop 的 Code 介面使用：
+
+- **終端機（CLI）**：先安裝 CLI，再從專案資料夾啟動 Claude Code。安裝與基本操作請參考[CLI 安裝教學](./Claude_Code_CLI_安裝與基本教學.md)。
+- **Claude Desktop**：可直接在圖形介面使用，不需要另外安裝 CLI。請安裝[Claude Desktop](https://claude.com/download)，登入後開啟 **Code** 分頁，選擇 **Local** 環境並開啟已放入本工具包 `.claude` 資料夾的專案，再輸入需求即可。詳細步驟請參考[官方 Desktop 入門說明](https://code.claude.com/docs/en/desktop-quickstart)。
+
+Claude Desktop 的 Code 分頁需要支援 Claude Code 的 Claude 付費方案。使用本工具包時，請在 Desktop 中開啟含有 `.claude` 設定的專案資料夾，讓專案技能和審查員可供 Claude 使用。
 
 ---
 
@@ -119,7 +124,7 @@ Claude 把所有審查結果整理給你，問你要處理哪些
 
 ### 第 3 步：重新開啟 Claude Code
 
-關掉 Claude Code 再打開，新的設定才會生效。
+關掉並重新開啟 Claude Code（或重新建立 Claude Desktop 的 Code 工作階段），新的設定才會生效。
 輸入 `/` 時，如果清單裡出現 `impl-plan`、`skill-critique`、`sec-review`，就代表裝好了。
 
 ---
